@@ -1,0 +1,1 @@
+{"version":3,"file":"shareAuth.d.ts","sourceRoot":"","sources":["../../src/middleware/shareAuth.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAG/D,UAAU,eAAgB,SAAQ,OAAO;IACvC,IAAI,CAAC,EAAE,GAAG,CAAC;CACZ;AAED,QAAA,MAAM,SAAS,GACb,KAAK,eAAe,EACpB,KAAK,QAAQ,EACb,MAAM,YAAY,4DA8BnB,CAAC;AAEF,eAAe,SAAS,CAAC"}

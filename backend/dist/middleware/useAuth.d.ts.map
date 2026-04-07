@@ -1,0 +1,1 @@
+{"version":3,"file":"useAuth.d.ts","sourceRoot":"","sources":["../../src/middleware/useAuth.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAC/D,UAAU,eAAgB,SAAQ,OAAO;IACvC,IAAI,CAAC,EAAE,GAAG,CAAC;CACZ;AAED,QAAA,MAAM,OAAO,GACX,KAAK,eAAe,EACpB,KAAK,QAAQ,EACb,MAAM,YAAY,4DA+CnB,CAAC;AACF,eAAe,OAAO,CAAC"}
